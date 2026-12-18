@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2965-find-missing-and-repeated-values](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2965-find-missing-and-repeated-values) |
 | [3394-check-if-grid-can-be-cut-into-sections](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3394-check-if-grid-can-be-cut-into-sections) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3875-construct-uniform-parity-array-i) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/0338-counting-bits) |
 | [0472-concatenated-words](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/0472-concatenated-words) |
 | [0877-stone-game](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/0877-stone-game) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/0209-minimum-size-subarray-sum) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Tree
 |  |
 | ------- |
@@ -356,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1683-invalid-tweets](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1757-recyclable-and-low-fat-products) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
