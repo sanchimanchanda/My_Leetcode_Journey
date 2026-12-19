@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1929-concatenation-of-array](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1929-concatenation-of-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2965-find-missing-and-repeated-values](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2965-find-missing-and-repeated-values) |
 | [3394-check-if-grid-can-be-cut-into-sections](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3394-check-if-grid-can-be-cut-into-sections) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0557-reverse-words-in-a-string-iii](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0876-middle-of-the-linked-list](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/0876-middle-of-the-linked-list) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Sorting
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1704-determine-if-string-halves-are-alike](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1704-determine-if-string-halves-are-alike) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1903-largest-odd-number-in-string](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1903-largest-odd-number-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/sanchimanchanda/My_Leetcode_Journey/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Divide and Conquer
